@@ -1,0 +1,52 @@
+.card {
+  width: 250px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  transition: transform 0.3s ease;
+  position: relative;
+}
+
+.card.added {
+  border: 2px solid #00c851;
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+  height: 160px;
+}
+
+.card h2 {
+  font-size: 1.2rem;
+  margin: 0.8rem 0 0.4rem;
+  color: #333;
+}
+
+.price {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.add-button {
+  background-color: #ff4081;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-button:hover {
+  background-color: #e91e63;
+}
+
+.card.added .add-button {
+  background-color: #00c851;
+}
